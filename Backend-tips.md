@@ -1,4 +1,4 @@
-To create new function using db: use 
+To create new function using db use:  
 'executeSql(query, callback)' e.g.
 `function getTodos(){
     executeSql('super query',
@@ -7,7 +7,7 @@ To create new function using db: use
         });
 }`
 
-If you need to use some data from this query (e.g. some GET) then you should use version with promise:
+If you need to use some data from this query (e.g. some GET) then you should use version with promise:  
 `function getTodos(){
     return new Promise((resolve, reject) => {
         executeSql('super query',
@@ -19,7 +19,7 @@ If you need to use some data from this query (e.g. some GET) then you should use
     });
 }`
 
-To create new endpoint use sth similar to code below, changing get to post/put/delete if required.
+To create new endpoint use sth similar to code below, changing get to post/put/delete if required:   
 `server.get('/endpoint', (req, res) => {
     res.setHeader('Access-Control-Allow-Origin', '*');
     doSth();
