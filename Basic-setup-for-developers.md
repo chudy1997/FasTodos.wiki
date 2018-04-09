@@ -14,9 +14,12 @@
     "password": "password",
     "database": "fastodos"
 }
+You can run mysql by going to 'Task Manager', clicking on 'Services' and finding MySQL, and running it there.
 
 If everything went fine, then you should be able to run:
 * server with 'node server/server.js'
 * client side with 'yarn dev'.
+
+If you have found this instruction not working, please let me know, sending e-mail to 'karolbartyzel@interia.pl'.
 
 
