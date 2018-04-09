@@ -1,10 +1,12 @@
 To create new function using db use 'executeSql(query, callback)' e.g.  
-`function getTodos(){  
+``` JavaScript
+function getTodos(){  
     executeSql('super query',  
         (err, result) => {  
             someCoolStuff();  
         });  
-}`  
+}
+```  
 
 If you need to use some data from this query (e.g. some GET) then you should use version with promise:  
 `function getTodos(){  
