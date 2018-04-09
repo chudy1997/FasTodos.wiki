@@ -1,4 +1,5 @@
-To create new function using db: use 'executeSql(query, callback)' e.g.
+To create new function using db: use 
+'executeSql(query, callback)' e.g.
 `function getTodos(){
     executeSql('super query',
         (err, result) => {
