@@ -1,3 +1,8 @@
+Technologies:
+* Node.js
+    * Express
+* MySQL
+
 To create new function using db use 'executeSql(query, callback)' e.g.  
 ``` JavaScript
 function getTodos(){  
