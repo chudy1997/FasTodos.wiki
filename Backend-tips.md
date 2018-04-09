@@ -9,7 +9,8 @@ function getTodos(){
 ```  
 
 If you need to use some data from this query (e.g. some GET) then you should use version with promise:  
-`function getTodos(){  
+``` JavaScript
+function getTodos(){  
     return new Promise((resolve, reject) => {  
         executeSql('super query',  
             (err, result) => {  
@@ -18,10 +19,13 @@ If you need to use some data from this query (e.g. some GET) then you should use
                 resolve(sth);  
             });  
     });  
-}`  
+}
+```  
 
 To create new endpoint use sth similar to code below, changing get to post/put/delete if required:   
-`server.get('/endpoint', (req, res) => {  
+``` JavaScript
+server.get('/endpoint', (req, res) => {  
     res.setHeader('Access-Control-Allow-Origin', '*');  
     doSth();  
-});`  
+});
+```  
