@@ -23,4 +23,5 @@ Now the easiest way to run server is to open workbench and new schema fastodos a
 
 You can check your usernames and password in workbench in this tab:
 ![usernames tab workbench](https://i.imgur.com/iWMHeeW.png)
+
 Now edit your configuration.json with username and password you setup and you can run server.js!
