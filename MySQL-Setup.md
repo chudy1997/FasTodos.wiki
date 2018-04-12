@@ -21,4 +21,6 @@ Choose default options, add your password which you want to also include in proj
 Now the easiest way to run server is to open workbench and new schema fastodos and thats it:
 ![setup fastodos db](https://i.imgur.com/p9yGnOl.png)
 
-Now edit your configuration.json with username: root , and your password you setup in server installation and you can run server.js!
+You can check your usernames and password in workbench in this tab:
+![usernames tab workbench](https://i.imgur.com/iWMHeeW.png)
+Now edit your configuration.json with username and password you setup and you can run server.js!
