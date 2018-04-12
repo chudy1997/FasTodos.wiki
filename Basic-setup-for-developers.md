@@ -1,5 +1,5 @@
 * Install node and npm (https://nodejs.org/en/download/)
-* Install mysql (https://dev.mysql.com/downloads/installer/)
+* Install and setup mysql (https://github.com/chudy1997/FasTodos/wiki/MySQL-Setup)
 
 * Paste in console: git clone https://github.com/chudy1997/FasTodos
 * Go to directory 'FasTodos' and paste in console: 
