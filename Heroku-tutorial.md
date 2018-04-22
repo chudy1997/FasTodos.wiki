@@ -8,18 +8,27 @@ https://api-fastodos.herokuapp.com/ | https://git.heroku.com/api-fastodos.git
 ## 2. Setup procfiles
 For each app, set PROCFILE=relative/path/to/Procfile/in/your/codebase
 ### Client
+heroku buildpacks:add -a api-fastodos https://github.com/heroku/heroku-buildpack-multi-procfile
+
 heroku config:set PROCFILE=client/components/App/Procfile
 
 heroku config:set NPM_CONFIG_PRODUCTION=false
 
 ### Server
-TO_BE_CONFIGURED
+heroku git:remote -a web-fastodos
 
-heroku buildpacks:add -a <app> https://github.com/heroku/heroku-buildpack-multi-procfile
+heroku buildpacks:add -a web-fastodos https://github.com/heroku/heroku-buildpack-multi-procfile
 
-example on adam-dev-ops:
+heroku config:set PROCFILE=server/Procfile
 
-heroku buildpacks:add -a api-fastodos https://github.com/heroku/heroku-buildpack-multi-procfile
+heroku config:set NPM_CONFIG_PRODUCTION=false
+
+### After setup you can switch between server and api with:
+heroku git:remote -a web-fastodos
+heroku git:remote -a api-fastodos
+
+### Check heroku variables like PROCFILE with:
+heroku config
 
 ## 3. Pushing your local branch changes
 
