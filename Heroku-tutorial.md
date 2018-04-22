@@ -25,6 +25,7 @@ heroku config:set NPM_CONFIG_PRODUCTION=false
 
 ### After setup you can switch between server and api with:
 heroku git:remote -a web-fastodos
+
 heroku git:remote -a api-fastodos
 
 ### Check heroku variables like PROCFILE with:
