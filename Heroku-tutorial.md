@@ -10,7 +10,7 @@ For each app, set PROCFILE=relative/path/to/Procfile/in/your/codebase
 ### Client
 heroku buildpacks:add -a api-fastodos https://github.com/heroku/heroku-buildpack-multi-procfile
 
-heroku config:set PROCFILE=client/components/App/Procfile
+heroku config:set PROCFILE=client/components/Procfile
 
 heroku config:set NPM_CONFIG_PRODUCTION=false
 
